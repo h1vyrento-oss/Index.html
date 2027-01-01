@@ -1,0 +1,6 @@
+{
+  "name": "H1 VYRENTO",
+  "description": "Cinematic 3D web engineering agency website featuring an interactive Three.js laptop and cloud node architecture, GSAP ScrollTrigger choreography, gold particle depth field, and interactive agency showcase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
